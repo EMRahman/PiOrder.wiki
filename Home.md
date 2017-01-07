@@ -1,6 +1,10 @@
 # Welcome to the PiOrder wiki!
 
-## Future ideas
+##Project Roadmap
+* Open up source code for others to experiment with
+* Engage with teenagers (+ older) to implement at a local restaurant/takeout
+
+## Product Roadmap
 Ordering:
 * In house customer ordering
 * Accurate automated waiting time estimation
