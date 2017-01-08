@@ -2,7 +2,7 @@
 
 ##Project Roadmap
 * Open up source code for others to experiment with
-* Engage with teenagers (+ older) to implement at a local restaurant/takeout
+* Engage with +16 to implement at a local restaurant/takeout
 
 ## Product Roadmap
 Ordering:
