@@ -1,6 +1,6 @@
 # Welcome to the PiOrder wiki!
 
-##Project Roadmap
+Project Roadmap:
 * Open up source code for others to experiment with
 * Engage with teenagers +16 to implement at a local restaurant, bar or takeout
 
