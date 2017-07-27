@@ -1,6 +1,5 @@
 # Welcome to the PiOrder wiki!
 
-
 ##Project Roadmap
 * Open up source code for others to experiment with
 * Engage with teenagers +16 to implement at a local restaurant, bar or takeout
@@ -11,7 +10,8 @@ Ordering:
 * Accurate automated waiting time estimation
 
 Payments:
-* Online payments
+* Online payments - done using Stripe.
+* CryptoCurrency payments
 * In house payments using customer's phone
 
 Using Order Data:
